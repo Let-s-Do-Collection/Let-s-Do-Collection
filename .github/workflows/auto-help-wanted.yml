@@ -18,9 +18,9 @@ jobs:
           days-before-pr-stale: -1
           days-before-pr-close: -1
           stale-issue-message: |
-            This issue hasn't seen any activity for 30 days.  
-            To help move things forward, it's now marked as `help wanted`.  
-            If you're interested in contributing, feel free to take a look!
+            It's been quiet here for 30 days, but we haven't forgotten this issue.  
+            We've marked it as `help wanted`, so anyone who'd like to work on it can jump in.  
+            If that's you, leave a comment here. We're happy to help you get started.
           stale-issue-label: "help wanted"
           exempt-issue-labels: "no automation,information needed"
           exempt-all-issue-assignees: true

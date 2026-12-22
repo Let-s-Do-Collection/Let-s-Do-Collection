@@ -26,19 +26,19 @@ jobs:
 
             const replies = {
               "fixed": [
-                "This issue has been marked as fixed and will be rolled out with the next release of the respective mod.",
+                "Good news: this bug is fixed! The fix will be in the next release of the mod.",
                 "",
-                "Thank you for your report and for being an active part of the [Let's Do] Series! ❤️",
+                "Thank you for reporting it. You helped make the mod better for everyone who plays it. ❤️",
               ],
               "implemented": [
-                "This suggestion has been implemented and will be included in the next release of the respective mod.",
+                "Good news: your idea made it into the mod! You'll find it in the next release.",
                 "",
-                "Thank you for your idea and for being an active part of the [Let's Do] Series! ❤️",
+                "Thank you for sharing it with us. We hope you enjoy seeing it in the game. ❤️",
               ],
               "information needed": [
-                "More information is needed to move forward with this report.",
+                "We'd like to get to the bottom of this, but we need a bit more information from you.",
                 "",
-                "If no additional details are provided within the next 10 days, this issue will be automatically closed.",
+                "Just reply here with whatever you can find. If we don't hear back within 10 days, this issue closes automatically, but you can still comment afterwards and we'll reopen it.",
               ],
             };
 

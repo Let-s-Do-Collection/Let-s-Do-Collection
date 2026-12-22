@@ -67,16 +67,16 @@ jobs:
             const isSuggestion = issue.labels.some((label) => label.name === "suggestion");
             const reply = isSuggestion
               ? [
-                  "Thanks so much for sharing your idea!",
+                  "Thank you for sharing your idea! Suggestions like yours help shape where the mods go next.",
                   "",
-                  "We'll take a look and let you know here if we have any questions.",
-                  "Feel free to add sketches, references or any other details at any time!",
+                  "We'll read through it and ask here if we have any questions.",
+                  "If more comes to mind, just add it in a comment. Sketches and reference pictures are very welcome.",
                 ]
               : [
-                  "Thanks so much for taking the time to report a bug!",
+                  "Thank you for the report! Every bug we hear about helps us make the mods a little better.",
                   "",
-                  "We'll take a look as soon as we get the chance and let you know here if we have any questions or need any more info.",
-                  "If you've got any extra info, screenshots or logs, feel free to add them any time!",
+                  "We'll look into it as soon as we can and ask here if we need anything else.",
+                  "If you notice something new or have a screenshot or log to add, just leave a comment.",
                 ];
 
             await github.rest.issues.createComment({ ...params, body: reply.join("\n") });
